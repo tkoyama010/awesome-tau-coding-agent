@@ -40,8 +40,7 @@ Contributions _very welcome_ but first see [Contributing](CONTRIBUTING.md).
 ## Extensions
 
 - [Tau example extensions](https://github.com/huggingface/tau/tree/main/examples/extensions) - Official samples for tools, hooks, permission gates, and sidebar status.
-- [tau-rtk](https://github.com/tkoyama010/tau-rtk) - RTK extension for Tau coding agent — rewrites bash commands for token savings.
-- [tau-web-access](https://github.com/tkoyama010/tau-web-access) - Web search and content extraction extension for Tau coding agent.
+- [oh-my-tau](https://github.com/tkoyama010/oh-my-tau) - Batteries-included distribution that bundles extensions: bash rewrites through rtk, web search and fetch, and a `/omt` command.
 
 ## Learning
 
